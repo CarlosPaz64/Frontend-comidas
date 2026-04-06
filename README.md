@@ -255,5 +255,3 @@ npm run preview  # Previsualiza el build de producción
 Este frontend consume la [API-Comidas](https://github.com/CarlosPaz64/API-Comidas) — backend construido con Express + TypeScript + Clean Architecture + MySQL.
 
 ---
-Desarrollado por **CarlosPaz64**  
-🔗 [github.com/CarlosPaz64](https://github.com/CarlosPaz64)
