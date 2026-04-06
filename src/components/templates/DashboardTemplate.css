@@ -1,0 +1,14 @@
+.dashboard {
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+.dashboard-header {
+  background: #111827;
+  color: white;
+  padding: 20px 40px;
+}
+
+.dashboard-content {
+  padding: 30px 40px;
+}

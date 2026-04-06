@@ -1,0 +1,79 @@
+/* src/components/molecules/MenuDayRow/MenuDayRow.css */
+.mdr {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 0;
+  border-bottom: 1px solid var(--color-border);
+  transition: background 0.15s;
+}
+
+.mdr:last-child { border-bottom: none; }
+.mdr:hover { background: var(--color-bg); }
+
+.mdr__dia {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  padding: 18px 20px;
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  align-items: flex-start;
+  padding-top: 20px;
+}
+
+.mdr__meals {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.mdr__meal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  border-bottom: 1px dashed var(--color-border);
+}
+
+.mdr__meal:last-child { border-bottom: none; }
+
+.mdr__meal-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  white-space: nowrap;
+  width: 90px;
+  flex-shrink: 0;
+}
+
+.mdr__meal-value {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.mdr__meal-value em {
+  color: var(--color-border);
+  font-style: normal;
+}
+
+.mdr__input {
+  flex: 1;
+  border: 1px solid var(--color-border);
+  border-radius: 7px;
+  padding: 7px 12px;
+  font-size: 0.88rem;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.mdr__input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-accent-subtle);
+}

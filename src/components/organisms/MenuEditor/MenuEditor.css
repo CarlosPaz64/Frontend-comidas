@@ -1,0 +1,149 @@
+/* src/components/organisms/MenuEditor/MenuEditor.css */
+.me {
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: 16px;
+  overflow: hidden;
+  animation: fadeUp 0.35s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.me-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 64px;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+/* --- Header --- */
+.me__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  border-bottom: 1.5px solid var(--color-border);
+  background: var(--color-bg);
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.me__meta { display: flex; align-items: center; gap: 8px; }
+
+.me__status-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: background 0.3s;
+}
+
+.me__status-dot[data-activo="true"] { background: #16a34a; box-shadow: 0 0 0 3px #dcfce7; }
+
+.me__status-label {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.me__header-actions { display: flex; gap: 8px; }
+
+/* --- Botones --- */
+.me__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.me__btn--primary {
+  background: var(--color-accent);
+  color: black;
+  border-color: var(--color-accent);
+}
+
+.me__btn--primary:hover { opacity: 0.88; }
+.me__btn--primary:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.me__btn--ghost {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.me__btn--ghost:hover { background: var(--color-bg); }
+
+.me__btn--danger {
+  background: transparent;
+  color: var(--color-danger);
+  border-color: #fecaca;
+}
+
+.me__btn--danger:hover { background: #fff1f1; }
+
+/* --- Error --- */
+.me__error {
+  margin: 16px 24px 0;
+  padding: 11px 16px;
+  border-radius: 8px;
+  background: #fff1f1;
+  color: var(--color-danger);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* --- Week selector --- */
+.me__week-select {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-accent-subtle);
+}
+
+.me__week-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--color-accent);
+  font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+.me__week-input {
+  border: 1px solid #fed7aa;
+  border-radius: 7px;
+  padding: 6px 12px;
+  font-size: 0.88rem;
+  background: white;
+  color: var(--color-text);
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.me__week-input:focus { border-color: var(--color-accent); }
+
+.me__week-badge {
+  padding: 12px 24px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  background: var(--color-accent-subtle);
+  border-bottom: 1px solid #fed7aa;
+  font-family: 'Bricolage Grotesque', sans-serif;
+}

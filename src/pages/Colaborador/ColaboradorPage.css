@@ -1,0 +1,69 @@
+/* src/pages/Colaborador/ColaboradorPage.css */
+
+.col-blocked {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: #f8fafc;
+  text-align: center;
+  padding: 24px;
+  animation: fadeUp 0.4s ease both;
+}
+
+.col-blocked__icon {
+  font-size: 3.5rem;
+  width: 80px;
+  height: 80px;
+  background: #fff1f1;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #fecaca;
+  margin-bottom: 8px;
+}
+
+.col-blocked__title {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.col-blocked__msg {
+  font-size: 0.92rem;
+  color: #64748b;
+  max-width: 340px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.col-change-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  color: #64748b;
+  border: 1.5px dashed #e2e8f0;
+  border-radius: 12px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  animation: fadeUp 0.3s ease both;
+}
+
+.col-change-btn:hover {
+  border-color: #ea580c;
+  color: #ea580c;
+  background: #fff7ed;
+}

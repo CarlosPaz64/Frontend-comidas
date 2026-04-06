@@ -1,0 +1,24 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --color-bg:           #f8fafc;
+  --color-surface:      #ffffff;
+  --color-surface-dark: #0f172a;
+  --color-border:       #e2e8f0;
+  --color-text:         #0f172a;
+  --color-muted:        #64748b;
+  --color-accent:       #ea580c;
+  --color-accent-subtle:#fff7ed;
+  --color-danger:       #dc2626;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

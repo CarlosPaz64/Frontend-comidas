@@ -1,0 +1,57 @@
+/* src/components/templates/ColaboradorTemplate/ColaboradorTemplate.css */
+
+.colaborador-layout {
+  min-height: 100vh;
+  background: #f1f5f9;
+  background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+  background-size: 24px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ── */
+.colaborador-layout header {
+  background: #0f172a;
+  color: white;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.colaborador-layout header h1 {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ── Main ── */
+.colaborador-layout main {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 36px 24px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .colaborador-layout header { padding: 0 16px; }
+  .colaborador-layout main   { padding: 24px 16px 48px; gap: 20px; }
+}
+
+@media (max-width: 480px) {
+  .colaborador-layout main { padding: 20px 12px 40px; }
+}

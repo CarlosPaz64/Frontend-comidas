@@ -1,0 +1,43 @@
+/* src/components/molecules/DateFilter/DateFilter.css */
+.date-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: 12px;
+  padding: 10px 16px;
+}
+
+.date-filter__label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  white-space: nowrap;
+  font-family: 'Syne', sans-serif;
+}
+
+.date-filter__input {
+  border: none;
+  background: transparent;
+  font-size: 0.9rem;
+  color: var(--color-text);
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  cursor: pointer;
+}
+
+.date-filter__btn {
+  background: var(--color-accent);
+  color: black;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Syne', sans-serif;
+  transition: opacity 0.15s;
+}
+
+.date-filter__btn:hover { opacity: 0.85; }

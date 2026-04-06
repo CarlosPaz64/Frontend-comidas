@@ -1,0 +1,77 @@
+/* src/components/molecules/PedidoItem/PedidoItem.css */
+
+@keyframes rowIn {
+  from { opacity: 0; transform: translateX(-6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.pedido-item {
+  border-bottom: 1px solid #f1f5f9;
+  animation: rowIn 0.3s ease both;
+  transition: background 0.15s;
+}
+
+.pedido-item:last-child { border-bottom: none; }
+.pedido-item:hover      { background: #fafafa; }
+
+.pedido-item td {
+  padding: 13px 16px;
+  font-size: 0.88rem;
+  color: #0f172a;
+  font-family: 'DM Sans', sans-serif;
+  vertical-align: middle;
+}
+
+/* Área */
+.pedido-item__area {
+  font-family: 'Bricolage Grotesque', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 0.88rem !important;
+  color: #0f172a !important;
+}
+
+/* Pills de cantidad */
+.pedido-item__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+.pedido-item__pill--desayuno {
+  background: #fff7ed;
+  color: #c2410c;
+  border: 1px solid #fed7aa;
+}
+
+.pedido-item__pill--comida {
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+/* Badges de estado */
+.pedido-item__badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+.badge--activo    { background: #dcfce7; color: #15803d; }
+.badge--pendiente { background: #fef9c3; color: #854d0e; }
+.badge--cancelado { background: #fee2e2; color: #b91c1c; }
+
+/* Fecha */
+.pedido-item__fecha {
+  font-size: 0.82rem !important;
+  color: #64748b !important;
+}

@@ -1,0 +1,60 @@
+/* src/components/molecules/StatCard/StatCard.css */
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--color-surface);
+  border-radius: 16px;
+  padding: 22px 24px;
+  border: 1.5px solid var(--color-border);
+  transition: transform 0.2s, box-shadow 0.2s;
+  animation: cardIn 0.5s ease both;
+}
+
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.stat-card__icon {
+  font-size: 2rem;
+  width: 56px; height: 56px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 14px;
+}
+
+.stat-card--orange .stat-card__icon { background: #fff7ed; }
+.stat-card--blue   .stat-card__icon { background: #eff6ff; }
+.stat-card--green  .stat-card__icon { background: #f0fdf4; }
+.stat-card--purple .stat-card__icon { background: #faf5ff; }
+
+.stat-card__body { display: flex; flex-direction: column; gap: 2px; }
+
+.stat-card__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  font-family: 'Syne', sans-serif;
+}
+
+.stat-card__value {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1;
+  font-family: 'Syne', sans-serif;
+  color: var(--color-text);
+}
+
+.stat-card--orange .stat-card__value { color: #ea580c; }
+.stat-card--blue   .stat-card__value { color: #2563eb; }
+.stat-card--green  .stat-card__value { color: #16a34a; }
+.stat-card--purple .stat-card__value { color: #9333ea; }
+
+.stat-card__sublabel { font-size: 0.78rem; color: var(--color-muted); }
